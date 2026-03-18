@@ -1,0 +1,8 @@
+data/train.csv
+data/featured_sales.csv
+data/cleaned_sales.csv
+data/predictions.csv
+data/feature_importances.csv
+models/
+__pycache__/
+*.pyc
